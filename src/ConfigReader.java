@@ -6,6 +6,7 @@ import java.util.Properties;
 
 public class ConfigReader {
 
+
     final Collection<String> allowedIps; //
     final Collection<String> deniedIps; //
     final Collection<String> sensitiveKeywords; // BARU

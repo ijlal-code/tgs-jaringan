@@ -14,6 +14,7 @@ import java.util.concurrent.Executors;
 public class TCPMultiThreadEchoServer {
     private static final int TELNET_PORT = 8080;
 
+
     private static Config config = new ConfigReader().getConfig(); //
 
     public static void main(String[] args) throws IOException {
